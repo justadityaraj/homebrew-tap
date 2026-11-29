@@ -1,8 +1,8 @@
 class Switchboard < Formula
   desc "Menu-bar browser picker that opens each link in the right browser or profile"
   homepage "https://adityarajsingh.com/switchboard/"
-  url "https://github.com/justadityaraj/switchboard-browser-picker/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "0655988020463ddac99acf53f6199d83d084a3aa683cfb1af23a3d229c9bb653"
+  url "https://github.com/justadityaraj/switchboard-browser-picker/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "ee9573481e4524a55ff4d7e4f4aaa4b58fd00f8f98957a05bf87f74d62a61b31"
   license "MIT"
 
   depends_on macos: :sonoma
