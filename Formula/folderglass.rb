@@ -1,8 +1,8 @@
 class Folderglass < Formula
   desc "Quick Look previews for folders, git repos, zip archives and Markdown"
   homepage "https://adityarajsingh.com/folderglass/"
-  url "https://github.com/justadityaraj/folderglass/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "546d6ba2e8255a37ad2b44a1ad91e06bf12dfabac1813b04fe1ca7e2199d1236"
+  url "https://github.com/justadityaraj/folderglass/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "28d224f6234c5010ef3040a354a1d5071f3c959eb64b9788bfdc62eaf743a6df"
   license "MIT"
 
   depends_on macos: :sonoma
